@@ -1,80 +1,81 @@
-.weather{
+.weather {
     place-self: center;
     padding: 40px;
-    border-radius: 10px;
-    background-image: linear-gradient(45deg,#2f4680,#500ae4);
+    border-radius: 20px;
+    background: linear-gradient(135deg, #ff9966, #4b69a1, #ff9966);
     display: flex;
     flex-direction: column;
     align-items: center;
-    box-shadow: 0px 0px 10px #f150f1;
+    color: white;
 }
 
-.search{
+.search {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 10px;
 }
 
-.search input{
-    height: 40px;
+.search input {
+    height: 45px;
     border: none;
     outline: none;
-    border-radius: 40px;
-    padding-left: 10px;
-    color: #626262;
-    background: #ebfffc;
-    font-size: 20px;
-}
-
-.search button{
-    padding: 13px;
     border-radius: 30px;
-    outline: none;
-    cursor: pointer;
+    padding: 0 15px;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #333;
+}
+
+.search button {
+    padding: 10px 18px;
+    border-radius: 30px;
     border: none;
+    cursor: pointer;
+    background: #ffffff;
+    font-weight: 600;
+    transition: 0.3s;
 }
 
-.search button:hover{
-    background-color: #f2e3f0;
-    font-weight: bolder;
+.search button:hover {
+    background: #e0e0e0;
 }
 
-.weather_img{
-    width: 100px;
-    height: 100px;
-    margin: 30px 0;
+.weather_img {
+    width: 120px;
+    height: 120px;
+    margin: 25px 0;
 }
 
-.temperature{
-    color: white;
+.temperature {
     font-size: 60px;
     font-weight: bold;
     line-height: 1;
 }
 
-.city{
-    color: white;
-    font-size: 40px;
+.city {
+    font-size: 36px;
+    margin-bottom: 10px;
 }
 
-.weather_data{
+.weather_data {
     width: 100%;
-    margin-top: 40px;
-    color: white;
+    margin-top: 30px;
     display: flex;
     justify-content: space-between;
-    align-items: center ;
-    gap: 5px;
 }
 
-.weather_data .col{
+.weather_data .col {
     display: flex;
-    align-items: flex-start;
-    gap: 8px;
-    font-size: 20px;
+    align-items: center;
+    gap: 10px;
 }
 
-.weather_data .col span{
-    display: block;
-    font-size: 16px;
+.weather_data .col p {
+    font-size: 20px;
+    margin: 0;
+}
+
+.weather_data .col span {
+    font-size: 14px;
+    opacity: 0.8;
 }
